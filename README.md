@@ -21,8 +21,7 @@ duplicate charges. An agent is only useful on it if its answers can be scored.
 ## Results
 
 - Sweep: 25 of 27 runs passed all seven checks, and a later batch passed 9 of 9.
-- Clean: 14 of 14 runs passed all seven checks; a planted wrong category made
-  the grader fail, as it should.
+- Clean: 14 of 14 runs passed all seven checks.
 - Every failure and fix is logged in `decisions.md`.
 
 ## Design choices
